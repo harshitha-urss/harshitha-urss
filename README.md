@@ -5,8 +5,6 @@ MSc Artificial Intelligence and Machine Learning in Science student at Queen Mar
 
 Explore my projects, technical work and professional journey below.
 
-Developing end-to-end AI applications across machine learning, deep learning and generative AI, combining industry internship experience with hands-on project development in predictive modelling, multimodal AI systems and Retrieval-Augmented Generation (RAG).
-
 ## Technical Skills
 
 **Programming Languages**
