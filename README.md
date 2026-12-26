@@ -1,6 +1,9 @@
 # Harshitha Mallenahalli Veerabhadraiah
 
-### AI Engineer | Generative AI & Multimodal Machine Learning
+### Harshitha MV | AI/ML Engineer | Generative AI & Multimodal Machine Learning
+MSc Artificial Intelligence and Machine Learning in Science student at Queen Mary University of London. I develop AI applications across machine learning, deep learning, Generative AI, multimodal systems and Retrieval-Augmented Generation (RAG), combining academic foundations with practical engineering experience.
+
+Explore my projects, technical work and professional journey below.
 
 Developing end-to-end AI applications across machine learning, deep learning and generative AI, combining industry internship experience with hands-on project development in predictive modelling, multimodal AI systems and Retrieval-Augmented Generation (RAG).
 
