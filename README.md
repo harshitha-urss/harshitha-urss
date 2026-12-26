@@ -79,8 +79,6 @@ A real-time computer vision application that monitors driver fatigue using facia
 London, UK (Remote) | November 2026 – Present
 
 - Contributing to AI-driven R&D for telecommunications network intelligence, exploring LLM integration with network graph context for intelligent fault detection and diagnosis.
-- Working with Open5GS and UERANSIM 5G simulation environments to support simulation dataset preparation and quality assessment.
-- Developing Python-based data processing workflows and exploring machine learning approaches for network fault classification and anomaly detection.
 
 ### Python & Applied Machine Learning Intern | Karunadu Technologies Pvt. Ltd.
 Bangalore, India | February 2026 – May 2026
